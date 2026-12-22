@@ -23,9 +23,9 @@ class MyDocument extends Document {
               "@context": "https://schema.org",
               "@type": "RealEstateAgent",
               "name": "Postacılar Yapı",
-              "url": "https://www.postacilar.com",
-              "logo": "https://www.postacilar.com/logo.webp",
-              "image": "https://www.postacilar.com/logo.webp",
+              "url": "https://postacilaryapi.com",
+              "logo": "https://postacilaryapi.com/logo.webp",
+              "image": "https://postacilaryapi.com/logo.webp",
               "description": "Çanakkale'nın güvenilir konut geliştiricisi. Life, Life 2, Prestige, Nova, Yakamoz, İdil, Nilüfer ve Lotus projelerini keşfedin.",
               "address": {
                 "@type": "PostalAddress",

@@ -56,14 +56,14 @@ export default function PostacilarLotus() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-lotus" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-lotus" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Lotus | Çanakkale Yeşil Yaşam Konut Projesi" />
         <meta property="og:description" content="Postacılar Lotus — Çanakkale'de huzurlu ve yeşil bir yaşam sunan konut projesi. Doğayla uyumlu tasarım, ferah yaşam alanları, kaliteli yapı." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-lotus" />
-        <meta property="og:image" content="https://www.postacilar.com/lotus/outside/lotus-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-lotus" />
+        <meta property="og:image" content="https://postacilaryapi.com/lotus/outside/lotus-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Lotus — Çanakkale yeşil yaşam konut projesi" />
@@ -71,7 +71,7 @@ export default function PostacilarLotus() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Lotus | Çanakkale Yeşil Yaşam Konut Projesi" />
         <meta name="twitter:description" content="Postacılar Lotus — Çanakkale'de huzurlu ve yeşil bir yaşam sunan konut projesi. Proje detayları ve görseller için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/lotus/outside/lotus-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/lotus/outside/lotus-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Lotus Çanakkale yeşil yaşam konut projesi" />
         <script
           type="application/ld+json"
@@ -79,8 +79,8 @@ export default function PostacilarLotus() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Lotus",
-            "url": "https://www.postacilar.com/postacilar-lotus",
-            "image": "https://www.postacilar.com/lotus/outside/lotus-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-lotus",
+            "image": "https://postacilaryapi.com/lotus/outside/lotus-outside-1.webp",
             "description": "Çanakkale Kepez'de sahile yürüme mesafesinde, 16 daireli konut projesi. Çanakkale Boğazı manzarası.",
             "address": {
               "@type": "PostalAddress",

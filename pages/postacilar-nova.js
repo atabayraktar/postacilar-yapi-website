@@ -55,14 +55,14 @@ export default function PostacilarNova() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-nova" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-nova" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Nova | Çanakkale Konut Projesi" />
         <meta property="og:description" content="Postacılar Nova — Çanakkale'de şık ve işlevsel tasarımıyla öne çıkan konut projesi. Modern mimari anlayışı ve yaşam konforu bir arada." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-nova" />
-        <meta property="og:image" content="https://www.postacilar.com/nova/outside/nova-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-nova" />
+        <meta property="og:image" content="https://postacilaryapi.com/nova/outside/nova-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Nova — Çanakkale konut projesi dış cephe" />
@@ -70,7 +70,7 @@ export default function PostacilarNova() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Nova | Çanakkale Konut Projesi" />
         <meta name="twitter:description" content="Postacılar Nova — Çanakkale'de şık ve işlevsel tasarımıyla öne çıkan konut projesi. Proje detayları ve görseller için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/nova/outside/nova-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/nova/outside/nova-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Nova Çanakkale konut projesi" />
         <script
           type="application/ld+json"
@@ -78,8 +78,8 @@ export default function PostacilarNova() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Nova",
-            "url": "https://www.postacilar.com/postacilar-nova",
-            "image": "https://www.postacilar.com/nova/outside/nova-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-nova",
+            "image": "https://postacilaryapi.com/nova/outside/nova-outside-1.webp",
             "description": "Çanakkale'de deniz manzaralı, park yakını modern konut projesi. 1+1, 2+1, 3+1 ve dubleks daire seçenekleri.",
             "address": {
               "@type": "PostalAddress",

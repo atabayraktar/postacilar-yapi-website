@@ -75,14 +75,14 @@ export default function PostacilarLife2() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-life2" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-life2" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Life 2 | Çanakkale Satılık Daire Konut Projesi" />
         <meta property="og:description" content="Postacılar Life 2 — Çanakkale'de satışı devam eden modern konut projesi. Dış cephe görselleri, iç mekan tasarımı ve daire tipleri için inceleyin." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-life2" />
-        <meta property="og:image" content="https://www.postacilar.com/life2/outside/life2-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-life2" />
+        <meta property="og:image" content="https://postacilaryapi.com/life2/outside/life2-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Life 2 — Çanakkale modern konut projesi dış cephe" />
@@ -90,7 +90,7 @@ export default function PostacilarLife2() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Life 2 | Çanakkale Satılık Daire Konut Projesi" />
         <meta name="twitter:description" content="Postacılar Life 2 — Çanakkale'de satışı devam eden modern konut projesi. Dış cephe görselleri, iç mekan tasarımı ve daire tipleri için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/life2/outside/life2-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/life2/outside/life2-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Life 2 Çanakkale konut projesi" />
         <script
           type="application/ld+json"
@@ -98,8 +98,8 @@ export default function PostacilarLife2() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Life 2",
-            "url": "https://www.postacilar.com/postacilar-life2",
-            "image": "https://www.postacilar.com/life2/outside/life2-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-life2",
+            "image": "https://postacilaryapi.com/life2/outside/life2-outside-1.webp",
             "description": "Çanakkale Esenler Mahallesi'nde 42 daireli, 2+1 ve 3+1 sıfır konut projesi. Gazi Meclis Caddesi, park manzarası, kapalı otopark.",
             "address": {
               "@type": "PostalAddress",

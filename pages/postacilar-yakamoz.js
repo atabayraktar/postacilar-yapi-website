@@ -58,14 +58,14 @@ export default function PostacilarYakamoz() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-yakamoz" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-yakamoz" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Yakamoz | Çanakkale Doğa İçinde Yaşam Projesi" />
         <meta property="og:description" content="Postacılar Yakamoz — Çanakkale'de doğayla iç içe, huzurlu bir yaşam sunan konut projesi. Yeşil çevre, ferah yaşam alanları ve kaliteli mimari." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-yakamoz" />
-        <meta property="og:image" content="https://www.postacilar.com/yakamoz/outside/yakamoz-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-yakamoz" />
+        <meta property="og:image" content="https://postacilaryapi.com/yakamoz/outside/yakamoz-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Yakamoz — Çanakkale doğa içinde konut projesi" />
@@ -73,7 +73,7 @@ export default function PostacilarYakamoz() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Yakamoz | Çanakkale Doğa İçinde Yaşam Projesi" />
         <meta name="twitter:description" content="Postacılar Yakamoz — Çanakkale'de doğayla iç içe, huzurlu bir yaşam sunan konut projesi. Proje detayları ve görseller için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/yakamoz/outside/yakamoz-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/yakamoz/outside/yakamoz-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Yakamoz Çanakkale doğa içinde konut" />
         <script
           type="application/ld+json"
@@ -81,8 +81,8 @@ export default function PostacilarYakamoz() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Yakamoz",
-            "url": "https://www.postacilar.com/postacilar-yakamoz",
-            "image": "https://www.postacilar.com/yakamoz/outside/yakamoz-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-yakamoz",
+            "image": "https://postacilaryapi.com/yakamoz/outside/yakamoz-outside-1.webp",
             "description": "Çanakkale Barbaros Mahallesi, 100. Yıl Caddesi'nde yeni kordon cepheli, Boğaz manzaralı konut projesi. 3+1 ve 4+1 dubleks daire seçenekleri.",
             "address": {
               "@type": "PostalAddress",

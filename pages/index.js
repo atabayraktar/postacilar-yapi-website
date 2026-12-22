@@ -25,14 +25,14 @@ export default function Home() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com" />
+        <link rel="canonical" href="https://postacilaryapi.com" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Yapı | Çanakkale İnşaat Firması & Satılık Daire Projeleri" />
         <meta property="og:description" content="Postacılar Yapı — Çanakkale'nin güvenilir inşaat firması. Esenler, Kepez, Barbaros mahallelerinde sıfır satılık daire projeleri: Life, Prestige, Nova, Yakamoz ve daha fazlası." />
-        <meta property="og:url" content="https://www.postacilar.com" />
-        <meta property="og:image" content="https://www.postacilar.com/logo.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com" />
+        <meta property="og:image" content="https://postacilaryapi.com/logo.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Yapı — Çanakkale'nin güvenilir inşaat firması" />
@@ -40,7 +40,7 @@ export default function Home() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Yapı | Çanakkale İnşaat & Satılık Daire" />
         <meta name="twitter:description" content="Postacılar Yapı — Çanakkale'nin güvenilir inşaat firması. Esenler, Kepez, Barbaros'ta sıfır daire projeleri. Life, Prestige, Nova, Yakamoz ve daha fazlası." />
-        <meta name="twitter:image" content="https://www.postacilar.com/logo.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/logo.webp" />
         <meta name="twitter:image:alt" content="Postacılar Yapı logosu" />
         <script
           type="application/ld+json"
@@ -48,9 +48,9 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "RealEstateAgent",
             "name": "Postacılar Yapı",
-            "url": "https://www.postacilar.com",
-            "logo": "https://www.postacilar.com/logo.webp",
-            "image": "https://www.postacilar.com/logo.webp",
+            "url": "https://postacilaryapi.com",
+            "logo": "https://postacilaryapi.com/logo.webp",
+            "image": "https://postacilaryapi.com/logo.webp",
             "description": "Çanakkale'nin güvenilir inşaat firması ve müteahhidi. Esenler, Kepez ve Barbaros mahallelerinde satılık sıfır daire konut projeleri.",
             "address": {
               "@type": "PostalAddress",
@@ -77,7 +77,7 @@ export default function Home() {
                     "name": "Postacılar Life",
                     "description": "42 daireli, 3+1 konut projesi. Esenler Mahallesi, Şehit Ömer Halis Demir Caddesi, Çanakkale Merkez.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Esenler Mahallesi, Şehit Ömer Halis Demir Caddesi No: 18/2", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-life"
+                    "url": "https://postacilaryapi.com/postacilar-life"
                   }
                 },
                 {
@@ -87,7 +87,7 @@ export default function Home() {
                     "name": "Postacılar Life 2",
                     "description": "42 daireli, 2+1 ve 3+1 konut projesi. Esenler Mahallesi, Gazi Meclis Caddesi, Çanakkale Merkez.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Esenler Mahallesi, Gazi Meclis Caddesi No: 12", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-life2"
+                    "url": "https://postacilaryapi.com/postacilar-life2"
                   }
                 },
                 {
@@ -97,7 +97,7 @@ export default function Home() {
                     "name": "Postacılar Prestige",
                     "description": "28 daireli lüks konut projesi. Deniz, doğa ve şehir manzarası. Boğazkent Mahallesi, Kepez / Çanakkale.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Boğazkent Mahallesi, Seyit Onbaşı Caddesi No: 19", "addressLocality": "Çanakkale", "addressRegion": "Kepez", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-prestige"
+                    "url": "https://postacilaryapi.com/postacilar-prestige"
                   }
                 },
                 {
@@ -107,7 +107,7 @@ export default function Home() {
                     "name": "Postacılar Nova",
                     "description": "1+1, 2+1, 3+1 ve dubleks daire seçenekleri. Deniz manzarası, modern mimari. Çanakkale.",
                     "address": { "@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-nova"
+                    "url": "https://postacilaryapi.com/postacilar-nova"
                   }
                 },
                 {
@@ -117,7 +117,7 @@ export default function Home() {
                     "name": "Postacılar Yakamoz",
                     "description": "Boğaz manzaralı, yeni kordon cepheli konut projesi. Barbaros Mahallesi, 100. Yıl Caddesi, Çanakkale.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Barbaros Mahallesi, 100. Yıl Caddesi", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-yakamoz"
+                    "url": "https://postacilaryapi.com/postacilar-yakamoz"
                   }
                 },
                 {
@@ -127,7 +127,7 @@ export default function Home() {
                     "name": "Postacılar İdil",
                     "description": "10 daireli apartman projesi. Okul, park ve hastanelere yakın. Esenler Mahallesi, Çanakkale.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Esenler Mahallesi", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-idil"
+                    "url": "https://postacilaryapi.com/postacilar-idil"
                   }
                 },
                 {
@@ -137,7 +137,7 @@ export default function Home() {
                     "name": "Postacılar Nilüfer",
                     "description": "36 daireli, 2+1 ve 3+1 konut projesi. Esenler Mahallesi, Çanakkale.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Esenler Mahallesi", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-nilufer"
+                    "url": "https://postacilaryapi.com/postacilar-nilufer"
                   }
                 },
                 {
@@ -147,7 +147,7 @@ export default function Home() {
                     "name": "Postacılar Lotus",
                     "description": "16 daireli, sahile yürüme mesafesinde, Çanakkale Boğazı manzaralı konut projesi. Kepez, Çanakkale.",
                     "address": { "@type": "PostalAddress", "streetAddress": "Kepez", "addressLocality": "Çanakkale", "addressCountry": "TR" },
-                    "url": "https://www.postacilar.com/postacilar-lotus"
+                    "url": "https://postacilaryapi.com/postacilar-lotus"
                   }
                 }
               ]

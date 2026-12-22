@@ -57,14 +57,14 @@ export default function PostacilarNilufer() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-nilufer" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-nilufer" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Nilüfer | Çanakkale Nilüfer Konut Projesi" />
         <meta property="og:description" content="Postacılar Nilüfer — Çanakkale'de yaşam kalitesini yükselten modern konut projesi. Merkezi konum, kaliteli yapı malzemeleri." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-nilufer" />
-        <meta property="og:image" content="https://www.postacilar.com/nilufer/outside/nilufer-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-nilufer" />
+        <meta property="og:image" content="https://postacilaryapi.com/nilufer/outside/nilufer-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Nilüfer — Çanakkale Nilüfer konut projesi dış cephe" />
@@ -72,7 +72,7 @@ export default function PostacilarNilufer() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Nilüfer | Çanakkale Nilüfer Konut Projesi" />
         <meta name="twitter:description" content="Postacılar Nilüfer — Çanakkale Nilüfer'de yaşam kalitesini yükselten konut projesi. Proje detayları ve görseller için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/nilufer/outside/nilufer-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/nilufer/outside/nilufer-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Nilüfer Çanakkale konut projesi" />
         <script
           type="application/ld+json"
@@ -80,8 +80,8 @@ export default function PostacilarNilufer() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Nilüfer",
-            "url": "https://www.postacilar.com/postacilar-nilufer",
-            "image": "https://www.postacilar.com/nilufer/outside/nilufer-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-nilufer",
+            "image": "https://postacilaryapi.com/nilufer/outside/nilufer-outside-1.webp",
             "description": "Çanakkale Esenler Mahallesi'nde 36 daireli konut projesi. 2 blok, 24 adet 3+1 ve 12 adet 2+1 daire. Açık otopark, çocuk oyun parkı, yeşil alan.",
             "address": {
               "@type": "PostalAddress",

@@ -57,14 +57,14 @@ export default function PostacilarPrestige() {
         <meta name="robots" content="index, follow" />
         <meta name="geo.region" content="TR-17" />
         <meta name="geo.placename" content="Çanakkale" />
-        <link rel="canonical" href="https://www.postacilar.com/postacilar-prestige" />
+        <link rel="canonical" href="https://postacilaryapi.com/postacilar-prestige" />
         <link rel="icon" href="/meta-logo.webp" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Postacılar Yapı" />
         <meta property="og:title" content="Postacılar Prestige | Çanakkale Lüks Konut Projesi" />
         <meta property="og:description" content="Postacılar Prestige — Çanakkale'de prestijli ve lüks yaşam anlayışıyla tasarlanmış konut projesi. Şık mimari, kaliteli malzeme ve üstün konfor." />
-        <meta property="og:url" content="https://www.postacilar.com/postacilar-prestige" />
-        <meta property="og:image" content="https://www.postacilar.com/prestige/outside/prestige-outside-1.webp" />
+        <meta property="og:url" content="https://postacilaryapi.com/postacilar-prestige" />
+        <meta property="og:image" content="https://postacilaryapi.com/prestige/outside/prestige-outside-1.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Postacılar Prestige — Çanakkale lüks konut projesi dış cephe" />
@@ -72,7 +72,7 @@ export default function PostacilarPrestige() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Postacılar Prestige | Çanakkale Lüks Konut Projesi" />
         <meta name="twitter:description" content="Postacılar Prestige — Çanakkale'de prestijli ve lüks yaşam anlayışıyla tasarlanmış konut projesi. Proje detayları ve görseller için inceleyin." />
-        <meta name="twitter:image" content="https://www.postacilar.com/prestige/outside/prestige-outside-1.webp" />
+        <meta name="twitter:image" content="https://postacilaryapi.com/prestige/outside/prestige-outside-1.webp" />
         <meta name="twitter:image:alt" content="Postacılar Prestige Çanakkale lüks konut projesi" />
         <script
           type="application/ld+json"
@@ -80,8 +80,8 @@ export default function PostacilarPrestige() {
             "@context": "https://schema.org",
             "@type": "ApartmentComplex",
             "name": "Postacılar Prestige",
-            "url": "https://www.postacilar.com/postacilar-prestige",
-            "image": "https://www.postacilar.com/prestige/outside/prestige-outside-1.webp",
+            "url": "https://postacilaryapi.com/postacilar-prestige",
+            "image": "https://postacilaryapi.com/prestige/outside/prestige-outside-1.webp",
             "description": "Çanakkale Kepez, Boğazkent Mahallesi'nde 28 daireli lüks konut projesi. Deniz, doğa ve şehir manzarası, kapalı otopark, yeşil bahçe.",
             "address": {
               "@type": "PostalAddress",

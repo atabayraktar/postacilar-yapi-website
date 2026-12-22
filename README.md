@@ -2,7 +2,7 @@
 
 Website for Postacılar Yapı, a construction company in Çanakkale, Turkey, showing its residential projects for sale. I first built it in 2021 and have kept it updated since.
 
-**Live:** https://www.postacilar.com
+**Live:** https://postacilaryapi.com
 
 ## What's in it
 
